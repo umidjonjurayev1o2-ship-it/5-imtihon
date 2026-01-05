@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    background-color: black;
+    color: white;
+}
+
+li>ul {
+    display: none;
+    position: absolute;
+}
+
+.menu {
+    gap: 5px;
+    display: none;
+    justify-content: center;
+    position: absolute;
+    background: rgb(202, 191, 88);
+    width: 180px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+a{
+    color: #ffffff;
+}
+li:hover .menu {
+    display: flex;
+}
+header{
+    background-color: rgba(0, 0, 0, 0.726);
+}
+li{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    width: 600px;
+}
+.sear{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 105px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+}
+
+img{
+    size: 230px;
+}
+h1{
+    justify-content: center;
+    display: flex;
+    color: white;
+}
+.rasmlar{
+    display: flex;
+    justify-content: center;
+}
+p{
+    width: 323px;
+    background-color: rgba(49, 47, 47, 0.842);
+}
+.champion{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding-top: 50px;
+    background-color: rgba(49, 47, 47, 0.842);
+}
+h2{
+    position: absolute;
+    left: 290px;
+    background-color: rgba(49, 47, 47, 0.842);
+}
+.champions{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding-top: 50px;
+    background-color: rgba(49, 47, 47, 0.842);
+}
+.h2{
+    padding-top: 180px;
+    background-color: rgba(49, 47, 47, 0.842);
+}
+.container{
+    padding: 50px;
+ }
+
+.wraper{
+    display: flex;
+    justify-content: space-between;
+ }
